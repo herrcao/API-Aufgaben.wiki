@@ -1,1 +1,1 @@
-![](/Image/API-Aufgaben.wiki/)
+![](API-Aufgaben.wiki/Image/API-Aufgaben.wiki/)
