@@ -1,1 +1,1 @@
-![](image/IMG_9195.JPG)
+![](/IMG_9195.JPG)
