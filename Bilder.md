@@ -1,1 +1,1 @@
-![](wiki/IMG_9195.JPG)
+![](image/IMG_9195.JPG)
